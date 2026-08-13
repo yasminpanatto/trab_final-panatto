@@ -1,0 +1,12 @@
+body {background-color: rgb(206, 132, 178);
+}
+h1 {border-color: rgb(207, 34, 164);
+    border-width: 6px;
+    border-style: double;
+}
+h1 { margin-left: 25%;
+     padding-right: 20%;
+    }
+h2 {font-size: 200%;
+    color:rgb(209, 23, 116)}
+    
